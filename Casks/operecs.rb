@@ -1,9 +1,9 @@
 cask "operecs" do
   arch arm: "-arm64", intel: ""
 
-  version "0.29.0"
-  sha256 arm:   "7932b39eea96ed9145884dd1bb439e4bdde77b7f615eb143dc3b9d04a9748c95",
-         intel: "b57336c125d4edee6d8fec3b6084cdd288feaef1fc5a568739176ded85f49920"
+  version "0.30.0"
+  sha256 arm:   "71b479ba8135101258dfd316c687022cd92f133fd132740c1b29ddec4bfc1d56",
+         intel: "7ac9a04fc34f1421c3d1e0ab00ca3ed144423f889ae9c619b322a0a6e728f08d"
 
   url "https://github.com/ezzeldinzozz-svg/operecs-browser/releases/download/v#{version}/Operecs-#{version}#{arch}.dmg"
   name "Operecs"
